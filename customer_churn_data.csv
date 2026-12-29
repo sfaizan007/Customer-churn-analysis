@@ -1,0 +1,251 @@
+customer_id,region,contract_type,payment_method,tenure_months,monthly_spend_usd,orders_per_month,support_tickets,days_since_last_order,discount_user,churn
+CUST-1059,South,Monthly,PayPal,7,80.03,2,0,31,Yes,Yes
+CUST-1102,Midwest,Quarterly,Credit Card,4,64.35,4,3,8,Yes,No
+CUST-1324,South,Monthly,Credit Card,25,21.52,1,2,6,Yes,No
+CUST-1440,West,Monthly,Debit Card,18,55.71,3,1,43,No,Yes
+CUST-1866,Midwest,Quarterly,Debit Card,17,28.52,3,3,62,No,No
+CUST-1975,Midwest,Monthly,Debit Card,26,54.52,5,2,11,Yes,No
+CUST-1041,South,Monthly,PayPal,1,,4,1,18,No,Yes
+CUST-1069,West,Monthly,PayPal,7,,4,2,11,No,Yes
+CUST-1081,South,Annual,Debit Card,40,,1,5,29,Yes,Yes
+CUST-1154,Northeast,Monthly,Debit Card,6,,0,1,1,No,Yes
+CUST-1162,West,Quarterly,Debit Card,25,,1,2,23,No,No
+CUST-1096,Midwest,Monthly,,32,45.93,4,1,13,No,No
+CUST-1121,West,Annual,,28,31.71,3,2,38,No,No
+CUST-1195,South,Monthly,,14,57.4,5,1,74,Yes,Yes
+CUST-1333,Midwest,Monthly,,10,63.79,3,1,8,Yes,No
+CUST-1371,West,Monthly,,35,53.0,6,1,14,No,No
+CUST-1012,Northeast,annual,Credit Card,43,60.06,7,1,50,Yes,Yes
+CUST-1013,South,annual,Debit Card,6,39.22,3,2,1,Yes,Yes
+CUST-1256,South,quarterly,Debit Card,15,27.94,0,3,7,Yes,No
+CUST-1271,South,annual,Credit Card,11,85.42,7,2,6,Yes,No
+CUST-1336,West,Monthly,Debit Card,3,19.43,1,2,17,No,Yes
+CUST-2177,South,Annual,Credit Card,20,65.62,5,0,2,No,No
+CUST-1927,West,Monthly,Debit Card,21,65.19,7,0,24,Yes,No
+CUST-1093,South,Annual,Debit Card,29,48.32,5,2,18,No,No
+CUST-1956,Midwest,Monthly,PayPal,1,69.6,4,0,6,No,Yes
+CUST-1477,Northeast,Monthly,Debit Card,5,45.19,3,0,12,No,No
+CUST-2071,Midwest,Monthly,PayPal,26,60.3,4,0,11,No,No
+CUST-1697,West,Monthly,Credit Card,5,44.47,1,1,1,No,Yes
+CUST-1340,South,Monthly,Credit Card,2,43.25,4,0,45,No,Yes
+CUST-1379,Midwest,Annual,PayPal,43,42.6,0,1,3,Yes,No
+CUST-1233,Northeast,Quarterly,Credit Card,39,50.3,0,1,48,Yes,Yes
+CUST-1701,South,Quarterly,Credit Card,17,61.06,5,1,1,No,No
+CUST-1977,South,Quarterly,Credit Card,3,47.04,3,2,26,No,Yes
+CUST-1733,Northeast,Quarterly,Debit Card,18,28.33,0,1,1,Yes,No
+CUST-1257,South,Annual,Debit Card,20,22.48,3,1,1,Yes,No
+CUST-1182,West,Monthly,Credit Card,6,53.28,4,3,19,Yes,No
+CUST-1289,Midwest,monthly,Credit Card,28,80.81,4,3,18,Yes,No
+CUST-1694,Midwest,Monthly,Debit Card,7,55.63,0,2,1,No,Yes
+CUST-1879,Northeast,Monthly,Bank Transfer,21,35.75,1,4,28,Yes,Yes
+CUST-1685,South,Annual,Debit Card,36,42.34,5,1,3,No,No
+CUST-2018,Midwest,Quarterly,Debit Card,33,,4,2,9,No,No
+CUST-1280,West,Annual,Debit Card,50,58.98,5,2,5,No,No
+CUST-1870,Midwest,Annual,Debit Card,57,64.89,4,2,14,Yes,No
+CUST-1212,Northeast,Quarterly,Debit Card,17,19.0,0,0,26,Yes,No
+CUST-1950,Northeast,Quarterly,Credit Card,27,60.32,2,2,7,Yes,No
+CUST-1311,Northeast,Monthly,Bank Transfer,1,58.27,6,3,3,Yes,No
+CUST-1385,West,Quarterly,Credit Card,10,39.54,3,2,5,No,No
+CUST-1686,Midwest,Quarterly,Bank Transfer,45,58.77,6,4,21,No,No
+CUST-1180,South,Monthly,Bank Transfer,15,61.99,7,1,7,No,No
+CUST-1361,Northeast,Monthly,PayPal,21,84.13,6,4,9,No,No
+CUST-1466,South,Monthly,PayPal,6,64.36,3,1,4,No,Yes
+CUST-1063,West,Annual,Bank Transfer,6,74.5,10,1,6,Yes,Yes
+CUST-1690,Midwest,Monthly,Credit Card,31,65.24,5,3,26,No,No
+CUST-1348,Northeast,monthly,PayPal,34,26.57,0,0,5,No,No
+CUST-1637,Northeast,Quarterly,Debit Card,27,53.41,12,2,15,Yes,No
+CUST-1026,Midwest,Annual,Bank Transfer,54,50.22,4,0,16,Yes,No
+CUST-1830,West,Monthly,PayPal,3,54.92,2,4,22,Yes,Yes
+CUST-1496,South,Monthly,Debit Card,20,36.39,3,1,12,Yes,Yes
+CUST-1305,West,Quarterly,Credit Card,17,19.0,4,2,12,No,No
+CUST-1444,South,Monthly,Debit Card,19,38.42,3,0,27,Yes,No
+CUST-1872,South,Monthly,Debit Card,17,73.07,3,1,13,Yes,No
+CUST-1867,South,Monthly,Credit Card,10,43.95,3,0,3,No,No
+CUST-1669,South,Monthly,PayPal,15,61.72,4,1,18,Yes,No
+CUST-1938,West,Annual,PayPal,33,28.27,1,1,1,No,No
+CUST-1742,West,Monthly,Debit Card,35,68.57,2,1,90,No,Yes
+CUST-1053,West,Annual,PayPal,59,37.66,0,5,2,No,No
+CUST-2053,West,Annual,Credit Card,52,79.6,0,2,1,No,No
+CUST-2113,South,Monthly,Debit Card,18,45.2,4,2,1,No,No
+CUST-1076,Northeast,Quarterly,Debit Card,10,67.09,5,1,1,Yes,No
+CUST-1608,Northeast,Monthly,Credit Card,9,43.19,3,1,35,No,No
+CUST-1138,South,Quarterly,Credit Card,33,57.09,1,0,53,No,No
+CUST-1895,Northeast,Quarterly,Debit Card,47,93.02,6,1,16,No,No
+CUST-1275,West,Quarterly,PayPal,38,73.19,6,0,6,No,No
+CUST-1170,Northeast,Quarterly,Credit Card,36,65.96,3,3,21,No,Yes
+CUST-1221,West,Quarterly,PayPal,8,57.22,5,1,3,No,No
+CUST-1123,West,Monthly,PayPal,6,41.74,6,3,8,No,Yes
+CUST-1924,Midwest,Annual,Credit Card,16,54.5,5,4,9,No,No
+CUST-1509,Midwest,Annual,Credit Card,10,27.38,1,1,6,Yes,No
+CUST-1058,South,Monthly,PayPal,27,36.01,4,1,1,No,No
+CUST-1589,South,Monthly,Credit Card,2,62.86,7,1,17,Yes,Yes
+CUST-1579,Midwest,Monthly,Credit Card,28,77.28,5,0,20,No,No
+CUST-1061,Midwest,Monthly,PayPal,29,71.97,7,2,14,Yes,No
+CUST-1639,Northeast,Monthly,Credit Card,21,31.84,0,4,28,No,Yes
+CUST-1542,South,Quarterly,PayPal,4,38.41,1,1,1,Yes,No
+CUST-1416,South,Monthly,Bank Transfer,10,56.05,3,4,68,Yes,Yes
+CUST-2173,Midwest,Quarterly,Bank Transfer,6,65.6,4,0,27,No,No
+CUST-2142,South,Monthly,Credit Card,19,68.04,1,4,4,No,Yes
+CUST-1568,South,Monthly,PayPal,34,46.89,1,1,5,No,No
+CUST-1737,West,Monthly,Credit Card,30,56.57,1,1,49,Yes,No
+CUST-1451,Northeast,Annual,Debit Card,8,,1,2,20,No,Yes
+CUST-2101,West,Monthly,Credit Card,4,87.15,7,0,21,Yes,No
+CUST-1168,West,Monthly,Debit Card,30,68.78,3,0,15,Yes,No
+CUST-1118,Northeast,Monthly,Credit Card,34,76.79,3,2,29,No,No
+CUST-2194,South,Quarterly,Debit Card,42,51.8,7,2,50,No,No
+CUST-1513,West,Annual,Credit Card,55,48.1,1,3,5,No,No
+CUST-1398,Northeast,Monthly,Credit Card,9,79.33,4,0,31,No,No
+CUST-1968,West,Monthly,PayPal,24,69.28,4,3,14,No,Yes
+CUST-1400,Northeast,Annual,Bank Transfer,20,23.8,2,2,12,Yes,Yes
+CUST-1679,South,Annual,PayPal,23,60.09,5,1,1,No,Yes
+CUST-1116,West,Annual,Credit Card,27,53.4,2,2,21,Yes,No
+CUST-2030,Northeast,Annual,PayPal,30,40.98,4,1,8,Yes,No
+CUST-1707,Midwest,Monthly,Credit Card,25,47.52,3,1,25,Yes,No
+CUST-1775,South,Annual,Credit Card,8,58.38,3,1,8,No,Yes
+CUST-1088,Northeast,Quarterly,PayPal,32,35.11,2,0,31,Yes,Yes
+CUST-1292,Northeast,Monthly,PayPal,9,23.32,2,3,54,No,Yes
+CUST-2039,West,Monthly,Debit Card,31,48.33,3,0,27,No,No
+CUST-1380,Northeast,Monthly,Debit Card,25,71.47,5,1,1,Yes,No
+CUST-2012,Northeast,Annual,Debit Card,39,59.03,6,2,11,No,No
+CUST-2076,Midwest,Monthly,Credit Card,18,101.28,6,1,8,No,Yes
+CUST-1580,Northeast,Monthly,Credit Card,13,79.82,3,2,7,Yes,Yes
+CUST-1167,South,Monthly,Credit Card,12,32.46,2,1,13,No,Yes
+CUST-1998,Midwest,Monthly,Credit Card,11,56.07,3,4,4,No,Yes
+CUST-1350,Northeast,Quarterly,Credit Card,21,80.33,7,2,29,No,Yes
+CUST-1484,Northeast,Quarterly,Credit Card,6,50.3,7,0,5,No,No
+CUST-1186,West,Quarterly,PayPal,33,52.71,2,3,7,No,No
+CUST-1905,Northeast,Monthly,Credit Card,16,48.94,1,3,49,No,No
+CUST-1653,Midwest,Quarterly,Credit Card,46,39.84,2,2,84,No,No
+CUST-2019,South,Annual,Credit Card,9,46.68,6,0,46,No,No
+CUST-1655,South,Monthly,Credit Card,17,58.64,9,3,1,Yes,Yes
+CUST-2145,Northeast,Monthly,Credit Card,30,59.53,3,0,39,No,No
+CUST-1110,South,Monthly,PayPal,30,50.29,3,2,1,No,No
+CUST-2075,West,Annual,Bank Transfer,58,49.64,4,1,36,No,No
+CUST-1946,Midwest,Monthly,Bank Transfer,17,19.0,0,2,3,Yes,No
+CUST-1937,West,Monthly,PayPal,19,45.2,1,6,21,No,Yes
+CUST-1991,South,Annual,PayPal,14,49.81,6,2,10,Yes,Yes
+CUST-1048,Midwest,Quarterly,Credit Card,43,28.57,3,5,2,No,No
+CUST-1448,South,Annual,Credit Card,32,92.4,5,1,17,Yes,No
+CUST-1750,Northeast,Quarterly,Credit Card,31,38.01,1,2,14,Yes,Yes
+CUST-1820,West,Monthly,Credit Card,21,74.25,6,1,14,Yes,No
+CUST-1246,Northeast,Annual,Credit Card,56,43.76,3,2,9,Yes,No
+CUST-1873,South,Quarterly,Debit Card,30,57.47,3,1,14,No,Yes
+CUST-2161,Northeast,Annual,Debit Card,31,77.19,8,2,85,Yes,No
+CUST-1624,South,Monthly,Debit Card,7,49.94,5,1,12,No,Yes
+CUST-1735,Northeast,Monthly,Credit Card,25,48.85,4,3,12,No,No
+CUST-1349,Northeast,Monthly,Credit Card,15,52.44,3,4,9,No,Yes
+CUST-1055,South,Quarterly,Bank Transfer,15,53.12,0,1,10,Yes,No
+CUST-2200,Midwest,Monthly,Debit Card,3,41.78,3,1,28,Yes,No
+CUST-2141,South,Annual,Credit Card,40,53.71,2,2,39,No,No
+CUST-1746,South,Annual,Debit Card,9,73.34,4,1,4,Yes,Yes
+CUST-1244,Midwest,Monthly,Credit Card,6,37.13,2,1,1,No,Yes
+CUST-1470,West,Annual,Credit Card,40,36.93,4,0,6,No,No
+CUST-1223,Northeast,Monthly,PayPal,1,47.01,0,3,2,Yes,Yes
+CUST-1150,West,Monthly,PayPal,8,39.81,0,1,83,Yes,Yes
+CUST-1412,Midwest,Annual,PayPal,33,41.89,5,1,13,No,No
+CUST-1799,West,Quarterly,Credit Card,47,75.03,7,1,10,Yes,No
+CUST-1815,Northeast,Annual,Credit Card,41,37.57,0,2,29,No,No
+CUST-2122,West,Annual,PayPal,27,57.02,3,2,1,Yes,No
+CUST-1222,Northeast,Quarterly,Credit Card,6,,9,4,4,No,No
+CUST-1943,Northeast,Quarterly,Debit Card,19,70.05,3,5,18,No,Yes
+CUST-1762,South,Monthly,Debit Card,18,57.9,4,0,9,No,No
+CUST-1321,Midwest,Quarterly,Debit Card,19,49.07,1,0,9,No,No
+CUST-1533,Northeast,Annual,Debit Card,10,66.92,5,1,1,No,Yes
+CUST-1808,Northeast,Annual,Debit Card,55,74.48,4,2,8,No,No
+CUST-1211,West,Quarterly,Credit Card,8,53.5,8,0,8,Yes,No
+CUST-1931,Northeast,Monthly,Credit Card,18,61.58,4,2,7,No,Yes
+CUST-1304,Northeast,Quarterly,Debit Card,25,38.17,2,2,5,Yes,Yes
+CUST-2057,Northeast,Annual,Credit Card,23,32.5,3,2,7,Yes,Yes
+CUST-1394,Midwest,Annual,Credit Card,41,104.51,8,3,37,Yes,Yes
+CUST-1970,Northeast,Monthly,Bank Transfer,35,52.32,6,2,5,No,Yes
+CUST-2000,Northeast,Monthly,PayPal,10,73.14,9,1,12,No,Yes
+CUST-1231,Midwest,Annual,Debit Card,48,53.37,4,3,33,Yes,No
+CUST-1472,West,Annual,Bank Transfer,43,67.89,10,2,10,No,No
+CUST-1649,West,Annual,Credit Card,57,19.0,4,2,20,No,No
+CUST-1175,South,Quarterly,PayPal,39,37.0,2,2,26,No,No
+CUST-1835,South,Monthly,Credit Card,34,47.17,1,2,31,Yes,Yes
+CUST-1440,West,Monthly,Debit Card,18,55.71,3,1,43,No,Yes
+CUST-1547,Northeast,Monthly,Credit Card,27,67.58,6,1,6,No,Yes
+CUST-2157,South,Monthly,PayPal,8,60.84,6,4,13,No,Yes
+CUST-2130,Midwest,Monthly,Credit Card,26,49.04,3,2,45,Yes,No
+CUST-1105,Midwest,Annual,Credit Card,44,64.03,1,1,89,No,Yes
+CUST-1822,Northeast,Monthly,Credit Card,10,62.73,5,3,3,Yes,Yes
+CUST-1034,Midwest,Annual,Credit Card,7,58.65,2,2,1,No,No
+CUST-1258,Midwest,Quarterly,Credit Card,13,58.52,9,2,67,Yes,No
+CUST-2044,Northeast,Quarterly,Credit Card,30,62.05,4,0,28,Yes,No
+CUST-1325,South,Annual,Credit Card,40,70.85,7,4,14,Yes,No
+CUST-1851,South,Monthly,Credit Card,28,79.18,5,2,2,Yes,No
+CUST-1607,Northeast,Monthly,PayPal,21,59.15,1,2,12,No,No
+CUST-1309,Northeast,Annual,Credit Card,33,45.64,1,4,45,No,Yes
+CUST-1458,West,Monthly,Debit Card,27,51.68,8,0,6,Yes,No
+CUST-1442,Northeast,Annual,Bank Transfer,53,45.61,3,0,3,No,No
+CUST-1095,West,Annual,Credit Card,50,57.55,2,2,35,No,Yes
+CUST-1612,Midwest,Annual,Credit Card,40,47.33,2,1,39,No,Yes
+CUST-1205,Northeast,Quarterly,PayPal,6,50.98,2,0,7,No,No
+CUST-1253,Northeast,Annual,Credit Card,24,43.57,0,2,11,No,No
+CUST-1591,South,Monthly,Bank Transfer,19,47.9,2,2,9,Yes,No
+CUST-2100,Northeast,Monthly,PayPal,3,45.77,3,2,45,Yes,Yes
+CUST-1301,Northeast,monthly,Bank Transfer,34,82.24,2,1,10,No,No
+CUST-1344,Midwest,Monthly,PayPal,26,44.0,3,0,8,No,No
+CUST-1501,South,Quarterly,Debit Card,25,30.81,4,1,4,No,No
+CUST-1662,Northeast,Annual,PayPal,51,102.67,3,2,8,No,No
+CUST-1604,Midwest,Monthly,Credit Card,19,65.61,5,2,50,No,Yes
+CUST-1852,Midwest,Quarterly,Credit Card,28,22.38,0,3,48,No,Yes
+CUST-1783,Northeast,Monthly,PayPal,8,69.11,5,3,2,No,No
+CUST-1617,Midwest,Monthly,Debit Card,29,23.69,5,2,18,No,No
+CUST-1011,Midwest,Monthly,Debit Card,26,45.26,2,1,54,Yes,No
+CUST-1480,South,Quarterly,Credit Card,11,29.67,2,3,14,No,Yes
+CUST-1395,South,Monthly,Credit Card,21,45.73,4,3,6,No,No
+CUST-2017,West,Monthly,Credit Card,27,47.54,1,3,9,Yes,Yes
+CUST-1064,South,Monthly,PayPal,20,44.8,4,1,12,Yes,No
+CUST-2027,South,Annual,PayPal,35,91.89,2,2,31,No,Yes
+CUST-1307,South,Quarterly,Bank Transfer,13,43.31,2,0,3,No,Yes
+CUST-1845,West,Monthly,Credit Card,30,25.05,2,1,4,Yes,Yes
+CUST-1438,Midwest,Annual,PayPal,16,68.41,3,2,65,Yes,No
+CUST-1930,Northeast,Monthly,Credit Card,21,58.96,5,0,65,Yes,No
+CUST-2174,South,Monthly,Credit Card,4,58.03,5,4,10,No,Yes
+CUST-1908,West,Monthly,PayPal,13,41.91,1,2,1,No,Yes
+CUST-1285,Northeast,Quarterly,Credit Card,30,58.66,6,0,38,No,No
+CUST-1856,South,Monthly,PayPal,4,50.39,4,1,29,No,Yes
+CUST-1585,South,Quarterly,Credit Card,19,69.04,4,1,23,No,No
+CUST-1345,Midwest,Monthly,PayPal,25,33.98,3,3,7,Yes,Yes
+CUST-1773,Northeast,Monthly,PayPal,22,89.02,6,4,41,No,Yes
+CUST-2133,Midwest,Monthly,Credit Card,19,35.81,1,1,7,No,Yes
+CUST-1443,Northeast,Monthly,Credit Card,24,71.89,3,3,17,Yes,Yes
+CUST-2023,Midwest,Annual,Credit Card,6,37.44,4,3,46,No,Yes
+CUST-1992,West,Quarterly,Credit Card,35,,2,2,1,No,No
+CUST-1323,West,Quarterly,Credit Card,34,59.91,9,3,20,No,No
+CUST-1504,South,Annual,Bank Transfer,16,54.72,1,1,2,No,No
+CUST-1640,Northeast,Monthly,Credit Card,18,56.94,4,1,9,Yes,No
+CUST-1552,South,Annual,PayPal,52,58.58,6,2,51,No,No
+CUST-1771,West,Monthly,Credit Card,24,64.71,6,2,24,Yes,No
+CUST-1567,West,Monthly,PayPal,13,48.25,4,3,1,No,No
+CUST-1636,South,Monthly,Bank Transfer,13,61.15,3,1,95,Yes,Yes
+CUST-1909,Northeast,Monthly,PayPal,6,85.01,8,0,24,Yes,No
+CUST-1373,Northeast,Monthly,PayPal,16,50.8,4,3,59,No,Yes
+CUST-1428,Northeast,Annual,Credit Card,51,81.05,4,7,39,No,No
+CUST-2160,West,Monthly,PayPal,16,70.44,4,2,6,Yes,No
+CUST-1912,South,Monthly,Credit Card,18,70.04,8,1,9,No,Yes
+CUST-1090,South,Monthly,Credit Card,8,49.44,4,1,3,No,No
+CUST-1772,South,Annual,Credit Card,35,71.1,5,2,12,No,No
+CUST-1999,South,Annual,Credit Card,10,34.44,4,3,17,Yes,Yes
+CUST-1779,West,Quarterly,Debit Card,38,26.74,0,1,6,No,No
+CUST-1139,South,Monthly,PayPal,26,24.68,2,3,18,Yes,No
+CUST-1952,West,Quarterly,PayPal,19,40.58,1,2,14,No,No
+CUST-1586,South,Monthly,Credit Card,6,56.51,3,2,38,Yes,Yes
+CUST-1408,South,Monthly,Credit Card,27,48.39,4,3,14,No,No
+CUST-1389,Northeast,Annual,Bank Transfer,33,48.81,3,2,54,No,No
+CUST-1541,Midwest,Annual,PayPal,24,61.26,4,1,9,No,No
+CUST-1551,Midwest,Quarterly,Debit Card,47,63.55,3,4,2,Yes,No
+CUST-1663,Northeast,Quarterly,PayPal,17,67.52,3,1,3,Yes,No
+CUST-2186,West,Annual,Debit Card,25,49.63,4,6,8,No,No
+CUST-1338,South,Quarterly,Credit Card,12,55.21,4,1,6,No,No
+CUST-1083,West,Monthly,PayPal,30,56.04,2,0,5,No,No
+CUST-1741,West,Monthly,Credit Card,21,84.56,5,2,1,No,Yes
+CUST-1148,West,Quarterly,Bank Transfer,37,47.94,3,1,57,No,No
+CUST-2121,West,Annual,Debit Card,22,87.94,8,0,12,No,No
+CUST-1826,South,Annual,Debit Card,28,86.67,3,1,4,No,No
+CUST-1922,South,Monthly,Credit Card,11,64.78,2,2,17,No,Yes
+CUST-1068,Northeast,Annual,Credit Card,34,45.81,1,1,7,No,No
+CUST-1151,South,Annual,Bank Transfer,27,24.95,3,2,7,Yes,No
+CUST-1553,West,Quarterly,Credit Card,47,76.83,4,1,6,No,No
