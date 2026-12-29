@@ -6,11 +6,13 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
 
+
 # 1. Load & inspect raw data
 df = pd.read_csv("customer_churn_data.csv")
 print("Raw shape:", df.shape)
 print("Duplicates:", df.duplicated().sum())
 print("Missing values:\n", df.isnull().sum()[df.isnull().sum() > 0])
+
 
 # 2. Clean data
 df_clean = df.drop_duplicates().copy()
@@ -20,11 +22,12 @@ df_clean["monthly_spend_usd"] = df_clean["monthly_spend_usd"].fillna(
 
 df_clean["payment_method"] = df_clean["payment_method"].fillna(
     df_clean["payment_method"].mode()[0])
-    
+
 df_clean["churn_flag"] = df_clean["churn"].map({"Yes": 1, "No": 0})
 
 print("Clean shape:", df_clean.shape)
 print(f"Overall churn rate: {df_clean['churn_flag'].mean() * 100:.1f}%")
+
 
 # 3. Simple Visualizations (2 basic bar charts)
 # Chart 1: Overall Churn Count
@@ -47,6 +50,7 @@ plt.tight_layout()
 plt.savefig("chart2_churn_by_contract.png")
 plt.close()
 
+
 # 4. Train Logistic Regression
 features = [
     "contract_type", "tenure_months", "monthly_spend_usd",
@@ -67,12 +71,14 @@ model = LogisticRegression(max_iter=1000, random_state=42)
 model.fit(X_train_scaled, y_train)
 y_pred = model.predict(X_test_scaled)
 
+
 # 5. Evaluate
 print("\nLogistic Regression Metrics:")
 print(f"Accuracy:  {accuracy_score(y_test, y_pred):.3f}")
 print(f"Precision: {precision_score(y_test, y_pred):.3f}")
 print(f"Recall:    {recall_score(y_test, y_pred):.3f}")
 print(f"F1 Score:  {f1_score(y_test, y_pred):.3f}")
+
 
 # 6. Predict on 2 new unseen customers
 new_customers = pd.DataFrame([
